@@ -1,0 +1,10 @@
+7zip
+chrome
+discord
+firefox
+git
+notepadpp
+obs
+python
+vlc
+vscode
