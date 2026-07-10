@@ -8,7 +8,7 @@ Official package repository for BatchManager.
 - packages.txt - Package index
 - version.txt - Repository version
 
-Maintained by CLDevs.
+Maintained.
 
 *Notes ANY suspicious Behavior Detected On Our Packages He Will be immediately Blacklisted*
 
